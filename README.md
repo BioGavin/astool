@@ -1,3 +1,5 @@
+
+
 # astool
 
 🧰 Here are some scripts for processing BGC related files, such as JSON, GBK, etc.
@@ -10,7 +12,7 @@
 
 ### 1.1 ex_smiles
 
-- Extract SMILES of NPRs/PKs products from the antiSMASH json result file and output a table in tsv format cantaining "locus, region, smiles" information.
+- Extract SMILES of NPRs/PKs products from the antiSMASH json result file and output a table in tsv format containing "file_path, record_id, region_id, smiles" information.
 
 ```shell
 astool ex_smiles -i <json_dir> -o smiles.tsv -t antismash
@@ -379,8 +381,6 @@ python3 ex_CDS_number_from_region_gbk.py -l gbk.list -o cds_number.tsv
 
 
 
-
-
 ## 5. Others
 
 ### 5.1 collect_gbk_file.py
@@ -456,8 +456,6 @@ Convert for one column:
 ```bash
 as2bs.py -i antiSMASH-BGC-Type.tsv -c antiSMASH-BGC -o bigscape-BGC-Type.tsv
 ```
-
-
 
 
 
